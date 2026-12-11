@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: MiniShoppingList
+## Notes: Save vendor items and organize character and account shopping lists.
+## Version: 1.7.0
+## OptionalDeps: TomTom, AuctionDB
+## SavedVariables: MiniShoppingListDB
+## SavedVariablesPerCharacter: MiniShoppingListCharacterDB
+
+Core.lua
+Costs.lua
+Waypoints.lua
+CrateData.lua
+Crates.lua
+CratePlanner.lua
+List.lua
+Merchant.lua
